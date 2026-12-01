@@ -1,6 +1,6 @@
 import { View } from 'react-native';
 import ContactInfo from '../components/ContactInfo';
-
+import SocialLinks from '../components/SocialLinks';
 export default function Index() {
   return (
     <View style={{
@@ -10,6 +10,7 @@ export default function Index() {
     }}>
 
       <ContactInfo />
+      <SocialLinks />
 
     </View>
   );
